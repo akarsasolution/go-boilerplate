@@ -1,0 +1,8 @@
+app:
+  name: "go-boilerplate"
+  port: 8080
+  env: "development"
+
+db:
+  driver: "postgres"
+  source: ""
